@@ -1,0 +1,18 @@
+pp 000000.bin points=124668 ground=72665 nonground=52003 centers=274
+ppseq 000000.bin ground=72665 nonground=52003
+pw 000000.bin ground=73805 nonground=50828 height=1.832
+pp 000001.bin points=124605 ground=72500 nonground=52105 centers=271
+ppseq 000001.bin ground=71866 nonground=52739
+pw 000001.bin ground=73503 nonground=51052 height=1.820
+pp 000002.bin points=124478 ground=71413 nonground=53065 centers=264
+ppseq 000002.bin ground=71413 nonground=53065
+pw 000002.bin ground=72436 nonground=51996 height=1.818
+pp 000003.bin points=124167 ground=70560 nonground=53607 centers=261
+ppseq 000003.bin ground=70535 nonground=53632
+pw 000003.bin ground=70920 nonground=53206 height=1.829
+pp 000004.bin points=123969 ground=69315 nonground=54654 centers=254
+ppseq 000004.bin ground=69095 nonground=54874
+pw 000004.bin ground=70119 nonground=53812 height=1.829
+pp 000005.bin points=123924 ground=68092 nonground=55832 centers=250
+ppseq 000005.bin ground=67638 nonground=56286
+pw 000005.bin ground=68854 nonground=55021 height=1.820

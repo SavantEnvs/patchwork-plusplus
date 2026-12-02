@@ -1,0 +1,11 @@
+project: savantenvs/patchwork-plusplus
+target: fuzz_patchworkpp_params
+
+cmds:
+  - cmd: /mayhem/fuzz_patchworkpp_params
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_patchworkpp_params/testsuite
